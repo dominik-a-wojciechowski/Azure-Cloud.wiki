@@ -6,7 +6,7 @@ The best options are **Consumption** (for small loads, ad-hoc taks, experiments,
 
 ## Overview
 
-![Logic App - Options](./LogicApp/diagram-logicapp-001.png)
+![Logic App - Options](https://raw.githubusercontent.com/dominik-a-wojciechowski/Azure-Cloud/main/wiki/AzureServices/LogicApp/diagram-logicapp-001.png)
 
 ## Technical details
 
@@ -42,7 +42,7 @@ The best options are **Consumption** (for small loads, ad-hoc taks, experiments,
 
 ### Simulation
 
-![Logic App - Options](./LogicApp/diagram-logicapp-002.png)
+![Logic App - Options](https://raw.githubusercontent.com/dominik-a-wojciechowski/Azure-Cloud/main/wiki/AzureServices/LogicApp/diagram-logicapp-002.png)
 **NOTE**: The presented calculations are only illustrative to show the difference between the options. For detailed calculation use Azure Calculator. 
 
 ## References
